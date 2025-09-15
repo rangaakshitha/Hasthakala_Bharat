@@ -25,7 +25,7 @@ const ReviewForm: React.FC<ReviewFormProps> = ({ onNewReview }) => {
     };
 
     try {
-      const res = await axios.post('http://localhost:5000/api/reviews', reviewData);
+      const res = await axios.post('https://hasthakala-bharat.onrender.com/api/reviews', reviewData);
 
       if (res.status === 201) {
         setMessage('Review submitted successfully!');

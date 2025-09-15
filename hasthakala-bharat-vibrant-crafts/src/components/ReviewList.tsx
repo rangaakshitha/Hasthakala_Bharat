@@ -20,7 +20,7 @@ const ReviewList: React.FC<ReviewListProps> = ({ refreshTrigger }) => {
 
   const fetchReviews = async () => {
     try {
-      const res = await axios.get('http://localhost:5000/api/reviews');
+      const res = await axios.get('https://hasthakala-bharat.onrender.com/api/reviews');
       setReviews(res.data);
     } catch (err) {
       console.error('❌ Failed to load reviews:', err);
