@@ -28,7 +28,8 @@ const Login = () => {
     if (!validate()) return;
 
     try {
-      const res = await fetch('https://hasthakala-bharat.onrender.com/login', {
+      const API = import.meta.env.VITE_API_BASE_URL;
+      const res = await fetch('${API}/login', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ username, password }),

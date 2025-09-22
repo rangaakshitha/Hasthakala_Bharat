@@ -39,7 +39,8 @@ const ChatBot = () => {
     if (image) formData.append('image', image);
 
     try {
-      const res = await axios.post('https://hasthakala-bharat.onrender.com/chat', formData, {
+      const API = import.meta.env.VITE_API_BASE_URL;
+      const res = await axios.post('${API}/chat', formData, {
         headers: { 'Content-Type': 'multipart/form-data' },
       });
 
